@@ -36,7 +36,6 @@ def webhook():
         return "OK", 200
 
     print("NEW UPDATE:")
-    print(data)
 
     message = data.get("message")
 
