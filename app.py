@@ -5,7 +5,7 @@ from flask import Flask, request
 app = Flask(__name__)
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
-OWNER_ID = 2020589750
+OWNER_ID = int(os.environ["OWNER_ID"])
 
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN is not set")
